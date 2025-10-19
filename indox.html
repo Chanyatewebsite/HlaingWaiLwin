@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="my">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hlaing Wai Lwin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hlaing Wai Lwin</h1>
+
+  <!-- Customer View -->
+  <div id="customerView" class="card">
+    <h3>WiFi ဈေးစာရင်း</h3>
+    <ul id="priceList"></ul>
+    <footer>ဆက်သွယ်ရန် Kpay: <strong>09970573598</strong></footer>
+    <div style="margin-top:16px">
+      <button id="showLoginBtn" style="background:#10b981">Admin Login</button>
+    </div>
+  </div>
+
+  <!-- Login View -->
+  <div id="loginCard" class="card" style="display:none">
+    <h3>Admin Login</h3>
+    <label>Email</label>
+    <input id="email" type="text" placeholder="admin@example.com">
+    <label>Password</label>
+    <input id="password" type="password" placeholder="password">
+    <div style="margin-top:10px;display:flex;gap:8px">
+      <button id="loginBtn">Login</button>
+      <button id="cancelLoginBtn" style="background:#6b7280">Cancel</button>
+    </div>
+    <p style="font-size:13px;color:#666">Default admin: <strong>chanyatewai2@gmail.com</strong> / <strong>Chan090</strong></p>
+  </div>
+
+  <!-- Admin Panel -->
+  <div id="adminPanel" class="card" style="display:none">
+    <h3>Manage WiFi Price List</h3>
+    <div style="margin:10px 0;padding:10px;background:#f0f7ff;border-radius:8px">
+      <label>WiFi Name</label>
+      <input id="wifiName" type="text" placeholder="ဥပမာ - ChitThe Oo">
+      <label>Duration (label)</label>
+      <input id="durationLabel" type="text" placeholder="30 မိနစ်">
+      <label>Price (Kyats)</label>
+      <input id="price" type="number" placeholder="500">
+      <div style="margin-top:10px">
+        <button id="addBtn">Add</button>
+        <button id="logoutBtn" style="background:#ef4444;margin-left:8px">Logout</button>
+      </div>
+    </div>
+
+    <table id="priceTable">
+      <thead>
+        <tr><th>WiFi Name</th><th>Duration</th><th>Price</th><th>Actions</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
